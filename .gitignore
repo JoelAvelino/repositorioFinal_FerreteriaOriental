@@ -1,0 +1,34 @@
+
+# Archivos temporales y registros
+*.log
+*.tmp
+*.temp
+
+# Configuración local y credenciales
+.env
+.env.*
+!.env.example
+/test_conection.php
+
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Copias de seguridad
+*.bak
+*.old
+# Dependencias
+/vendor/
+/node_modules/
+
+# Cachés y resultados de pruebas
+/.phpunit.cache/
+/.phpunit.result.cache
+/coverage/
+
+/vendor/
+/node_modules/
+
+# Respaldo del repositorio Git anterior
+/.git_respaldo/

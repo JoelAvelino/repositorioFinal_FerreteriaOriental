@@ -1,0 +1,21 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?:app|bin|config|database|docs|test|\.git)(?:/|$) - [F,NC,L]
+    RewriteRule ^\.env(?:\..*)?$ - [F,NC,L]
+    RewriteRule ^test_conection\.php$ - [F,NC,L]
+    RewriteRule \.(?:sql|md|log)$ - [F,NC,L]
+</IfModule>
+
+<IfModule mod_authz_core.c>
+    <RequireAll>
+        Require all granted
+        Require not expr "%{REQUEST_URI} =~ m#(?:^|/)(?:app|bin|config|database|docs|test|\.git)(?:/|$)#i"
+        Require not expr "%{REQUEST_URI} =~ m#(?:^|/)\.env(?:\..*)?$#i"
+        Require not expr "%{REQUEST_URI} =~ m#(?:^|/)test_conection\.php$#i"
+        Require not expr "%{REQUEST_URI} =~ m#\.(?:sql|md|log)$#i"
+    </RequireAll>
+
+    <FilesMatch "(?i)(?:^\.env(?:\..*)?$|^test_conection\.php$|\.(?:sql|md|log)$)">
+        Require all denied
+    </FilesMatch>
+</IfModule>

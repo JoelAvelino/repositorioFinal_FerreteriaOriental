@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Tu cuenta ha sido creada · HostMarva</title>
+  <style>
+    :root {
+      --brand-50: #f5f3ff;
+      --brand-100: #ede9fe;
+      --brand-500: #8b5cf6;
+      --brand-600: #7c3aed;
+      --brand-700: #6d28d9;
+      --slate-50: #f8fafc;
+      --slate-100: #f1f5f9;
+      --slate-200: #e2e8f0;
+      --slate-500: #64748b;
+      --slate-600: #475569;
+      --slate-700: #334155;
+      --slate-900: #0f172a;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--slate-900);
+      background:
+        radial-gradient(1200px 500px at 50% -10%, var(--brand-100), transparent 70%),
+        var(--slate-50);
+      line-height: 1.55;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+    .card {
+      width: 100%;
+      max-width: 560px;
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      padding: 40px 36px 32px;
+      text-align: center;
+    }
+    .logo {
+      display: block;
+      margin: 0 auto 20px;
+      width: 200px;
+      height: auto;
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brand-700);
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.6rem, 4vw, 2rem);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+    .lead {
+      margin: 0 auto 28px;
+      max-width: 42ch;
+      color: var(--slate-600);
+      font-size: 1.05rem;
+    }
+    ol {
+      margin: 0 0 28px;
+      padding: 0;
+      list-style: none;
+      text-align: left;
+    }
+    ol li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 12px 0;
+      border-top: 1px solid var(--slate-100);
+      color: var(--slate-700);
+      font-size: 0.98rem;
+    }
+    ol li:last-child { border-bottom: 1px solid var(--slate-100); }
+    .num {
+      flex: 0 0 28px;
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: var(--brand-50);
+      color: var(--brand-700);
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+    .path {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+      background: var(--slate-100);
+      padding: 0.05em 0.28em;
+      border-radius: 5px;
+      color: var(--slate-900);
+      white-space: nowrap;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      background: var(--brand-600);
+      color: var(--white);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+    }
+    .btn:hover { background: var(--brand-700); }
+    .btn:focus-visible {
+      outline: 2px solid var(--brand-500);
+      outline-offset: 2px;
+    }
+    .btn-ghost {
+      background: var(--white);
+      color: var(--slate-700);
+      border: 1px solid var(--slate-200);
+    }
+    .btn-ghost:hover { background: var(--slate-50); }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--slate-500);
+    }
+    footer a {
+      color: var(--brand-700);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 480px) {
+      .card { padding: 28px 20px 24px; border-radius: 16px; }
+      .logo { width: 160px; }
+      .actions { flex-direction: column; }
+      .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="data:image/png;base64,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" width="314" height="96" alt="HostMarva">
+    <p class="eyebrow">HostMarva</p>
+    <h1>¡Bienvenido! Tu cuenta ha sido creada</h1>
+    <p class="lead">Tu espacio de hosting ya está listo. Para publicar tu sitio, solo tienes que subir tus archivos a la carpeta <span class="path">htdocs</span>.</p>
+    <ol>
+      <li>
+        <span class="num">1</span>
+        <span>Entra a tu panel de control con los datos que recibiste al crear la cuenta.</span>
+      </li>
+      <li>
+        <span class="num">2</span>
+        <span>Abre el Administrador de archivos o conéctate por FTP.</span>
+      </li>
+      <li>
+        <span class="num">3</span>
+        <span>Entra a la carpeta <span class="path">htdocs</span>, sube tus archivos y borra o reemplaza este <span class="path">index</span>.</span>
+      </li>
+    </ol>
+    <div class="actions">
+      <a class="btn" href="https://hostmarva.com/ingresar">Ir a mi cuenta</a>
+      <a class="btn btn-ghost" href="https://hostmarva.com/ayuda">Centro de ayuda</a>
+    </div>
+  </main>
+  <footer>
+    <p>HostMarva · un servicio de Soluciones Marva<br>
+    <a href="https://hostmarva.com/contacto">Contacto</a> · <a href="https://hostmarva.com">hostmarva.com</a></p>
+  </footer>
+</body>
+</html>
